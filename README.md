@@ -22,14 +22,6 @@ Projenin kök dizininin dışarıya açık olması nedeniyle sunucu kaynak kodla
 | **RF-02** | Kritik Dizin ve Kaynak Kod İfşası (express.static) | A05: Security Misconfiguration | **Kritik** |
 | **RF-03** | Sabit JWT Gizli Anahtarı ve Yetkisiz Yönetici Erişimi | A07: Identification & Auth Failures | **Kritik** |
 
-## 
-
-## 
-
-## 
-
-## 
-
 ## **3\. Test Metodolojisi**
 
 1. Test ortamında standart bir kullanıcı hesabı oluşturularak uygulama akışları incelenmiştir.  
@@ -59,7 +51,15 @@ Oturum belirtecinin ve kullanıcı rolünün localStorage üzerinde tutulması, 
 
 	  
 RF-01 Görsel ¹ 
+![Görsel 1](Görsel1.png)
+
+##
 
 RF-02 Görsel ² 
+![Görsel 2](Görsel2.png)
+
+##
 
 RF-03 Görsel ³   
+![Görsel 3](Görsel3.png)
+
