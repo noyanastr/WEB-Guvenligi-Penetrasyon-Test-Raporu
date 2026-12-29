@@ -51,15 +51,15 @@ Oturum belirtecinin ve kullanıcı rolünün localStorage üzerinde tutulması, 
 
 	  
 RF-01 Görsel ¹ 
-![Görsel 1](Görsel1.png)
+![Görsel 1](görsel1.png)
 
 ##
 
 RF-02 Görsel ² 
-![Görsel 2](Görsel2.png)
+![Görsel 2](görsel2.png)
 
 ##
 
 RF-03 Görsel ³   
-![Görsel 3](Görsel3.png)
+![Görsel 3](görsel3.png)
 
